@@ -16,37 +16,37 @@ Terma të njëjtë që përdoren në Kosovë: pompa termike = termo pompa; ngroh
 
 ## Pompa termike
 
-- [Pompa termike (termo pompa) ajër-ujë](https://comfort-clima.com/pompa-termike.html): për nxemje, ngrohje në dysheme, radiatorë, ftohje dhe ujë të ngrohtë. Fujitsu dhe Haier, monobloc dhe split, 4–16 kW, klasë deri në A+++, punojnë deri në -25°C; Haier R290 deri në 80°C ujë.
+- [Pompa termike (termo pompa) ajër-ujë](https://comfort-clima.com/pompa-termike): për nxemje, ngrohje në dysheme, radiatorë, ftohje dhe ujë të ngrohtë. Fujitsu dhe Haier, monobloc dhe split, 4–16 kW, klasë deri në A+++, punojnë deri në -25°C; Haier R290 deri në 80°C ujë.
 
 ## Klimatizim
 
-- [Klima / kondicionerë ajri](https://comfort-clima.com/kondicionere.html): Fujitsu, Haier dhe HEC.
-- [Kondicionerë split](https://comfort-clima.com/kondicionere-split.html)
-- [Multi-split](https://comfort-clima.com/multi-split.html)
-- [Sisteme VRF](https://comfort-clima.com/vrf.html): Fujitsu Airstage dhe Haier MRV.
-- [Chillerë](https://comfort-clima.com/chillers.html): Haier.
-- [Fan coil (konvektorë)](https://comfort-clima.com/fan-coil.html): Aertesi.
+- [Klima / kondicionerë ajri](https://comfort-clima.com/kondicionere): Fujitsu, Haier dhe HEC.
+- [Kondicionerë split](https://comfort-clima.com/kondicionere-split)
+- [Multi-split](https://comfort-clima.com/multi-split)
+- [Sisteme VRF](https://comfort-clima.com/vrf): Fujitsu Airstage dhe Haier MRV.
+- [Chillerë](https://comfort-clima.com/chillers): Haier.
+- [Fan coil (konvektorë)](https://comfort-clima.com/fan-coil): Aertesi.
 
 ## Ventilim
 
-- [Rikuperatorë (rekuperatorë), ventilim me rikuperim nxehtësie](https://comfort-clima.com/rikuperator.html): Dogu (me kanale, deri në 94% rikuperim sipas prodhuesit) dhe O.ERRE (lokal, në mur).
-- [AHU](https://comfort-clima.com/ahu.html): njësi për trajtimin e ajrit.
-- [Ventilim kuzhine](https://comfort-clima.com/ventilim-kuzhine.html)
-- [Ventilatorë](https://comfort-clima.com/ventilator.html): Cvsair.
-- [Grila dhe difuzorë](https://comfort-clima.com/grila-difuzore.html)
+- [Rikuperatorë (rekuperatorë), ventilim me rikuperim nxehtësie](https://comfort-clima.com/rikuperator): Dogu (me kanale, deri në 94% rikuperim sipas prodhuesit) dhe O.ERRE (lokal, në mur).
+- [AHU](https://comfort-clima.com/ahu): njësi për trajtimin e ajrit.
+- [Ventilim kuzhine](https://comfort-clima.com/ventilim-kuzhine)
+- [Ventilatorë](https://comfort-clima.com/ventilator): Cvsair.
+- [Grila dhe difuzorë](https://comfort-clima.com/grila-difuzore)
 
 ## Ngrohje ftohje dhe aksesorë
 
 - Ngrohje në dysheme: gypa dhe komponentë për sisteme me pompë termike.
-- [Rezervuarë dhe boiler](https://comfort-clima.com/rezervuare.html): Tiki.
-- [Kalkulatori i ngrohjes](https://comfort-clima.com/kalkulatori.html): llogaritje e kapacitetit të sistemit.
-- [Kalkulatori i kondicionerit](https://comfort-clima.com/kalkulatori-kondicionerit.html): klasa e kondicionerit në BTU sipas sipërfaqes së dhomës.
+- [Rezervuarë dhe boiler](https://comfort-clima.com/rezervuare): Tiki.
+- [Kalkulatori i ngrohjes](https://comfort-clima.com/kalkulatori): llogaritje e kapacitetit të sistemit.
+- [Kalkulatori i kondicionerit](https://comfort-clima.com/kalkulatori-kondicionerit): klasa e kondicionerit në BTU sipas sipërfaqes së dhomës.
 
 ## Kompania
 
-- [Rreth nesh](https://comfort-clima.com/rreth-nesh.html)
-- [Të gjitha pajisjet](https://comfort-clima.com/produktet.html)
-- [Pyetje të shpeshta](https://comfort-clima.com/index.html#pyetje)
+- [Rreth nesh](https://comfort-clima.com/rreth-nesh)
+- [Të gjitha pajisjet](https://comfort-clima.com/produktet)
+- [Pyetje të shpeshta](https://comfort-clima.com/#pyetje)
 - [English version](https://comfort-clima.com/en/)
 
 ## English
@@ -54,12 +54,12 @@ Terma të njëjtë që përdoren në Kosovë: pompa termike = termo pompa; ngroh
 Comfort Clima is a heating, air conditioning and ventilation (HVAC) equipment distributor in Prishtina (Pristina), Kosovo. It supplies heat pumps, air conditioners, VRF systems, chillers, fan coils, heat recovery units, air handling units and kitchen ventilation from Fujitsu, Haier, Dogu, Aertesi, O.ERRE, Tiki, Cvsair and HEC, as well as underfloor heating pipes and components, for installers and resellers (wholesale), designers, developers and homeowners. It helps with system design and equipment selection, and installation and maintenance are available on request. Phone +383 48 77 22 88, info@comfort-clima.com, Monday–Friday 08:00–17:00.
 
 - [Home (English)](https://comfort-clima.com/en/)
-- [Air-to-water heat pumps](https://comfort-clima.com/en/pompa-termike.html): Fujitsu and Haier, 4–16 kW, up to A+++, heating down to -25°C, for underfloor heating, radiators, cooling and hot water.
-- [Air conditioners](https://comfort-clima.com/en/kondicionere.html): Fujitsu, Haier and HEC, split and multi-split.
-- [VRF systems](https://comfort-clima.com/en/vrf.html): Fujitsu Airstage and Haier MRV.
-- [Chillers](https://comfort-clima.com/en/chillers.html) and [fan coils](https://comfort-clima.com/en/fan-coil.html)
-- [Heat recovery ventilation](https://comfort-clima.com/en/rikuperator.html): Dogu ducted units (up to 94% heat recovery, per the manufacturer) and O.ERRE single-room units.
-- [Air handling units](https://comfort-clima.com/en/ahu.html) and [kitchen ventilation](https://comfort-clima.com/en/ventilim-kuzhine.html)
-- [Heat pump calculator](https://comfort-clima.com/en/kalkulatori.html)
-- [Air conditioner calculator](https://comfort-clima.com/en/kalkulatori-kondicionerit.html): the BTU class from the room area.
-- [All equipment](https://comfort-clima.com/en/produktet.html) · [About us](https://comfort-clima.com/en/rreth-nesh.html)
+- [Air-to-water heat pumps](https://comfort-clima.com/en/pompa-termike): Fujitsu and Haier, 4–16 kW, up to A+++, heating down to -25°C, for underfloor heating, radiators, cooling and hot water.
+- [Air conditioners](https://comfort-clima.com/en/kondicionere): Fujitsu, Haier and HEC, split and multi-split.
+- [VRF systems](https://comfort-clima.com/en/vrf): Fujitsu Airstage and Haier MRV.
+- [Chillers](https://comfort-clima.com/en/chillers) and [fan coils](https://comfort-clima.com/en/fan-coil)
+- [Heat recovery ventilation](https://comfort-clima.com/en/rikuperator): Dogu ducted units (up to 94% heat recovery, per the manufacturer) and O.ERRE single-room units.
+- [Air handling units](https://comfort-clima.com/en/ahu) and [kitchen ventilation](https://comfort-clima.com/en/ventilim-kuzhine)
+- [Heat pump calculator](https://comfort-clima.com/en/kalkulatori)
+- [Air conditioner calculator](https://comfort-clima.com/en/kalkulatori-kondicionerit): the BTU class from the room area.
+- [All equipment](https://comfort-clima.com/en/produktet) · [About us](https://comfort-clima.com/en/rreth-nesh)

@@ -133,10 +133,10 @@ var T={
   view:["Shiko produktin","View product"],
   bigExt:function(max,v){return EN?'You need about '+v+' L and our largest tank is '+max+' L, so we propose that one. For more, write to us.':'Ju duhen rreth '+v+' L, ndërsa bojleri ynë më i madh është '+max+' L, prandaj po e propozojmë atë. Për më shumë, na shkruani.'},
   bigInt:function(v){return EN?'The indicative required volume is '+v+' L. The integrated cylinder must be assessed against the selected model and household demand.':'Vëllimi orientues i kërkuar është '+v+' L. Kapaciteti i bojlerit të integruar duhet shqyrtuar sipas modelit dhe konsumit të familjes.'},
-  fan:function(){var h='<a class="text-link" href="fan-coil.html">'+(EN?'our fan coils from Aertesi':'fan coil-et tonë nga Aertesi')+'</a>';return (EN?'See ':'Shihni ')+h+'.'},
+  fan:function(){var h='<a class="text-link" href="fan-coil">'+(EN?'our fan coils from Aertesi':'fan coil-et tonë nga Aertesi')+'</a>';return (EN?'See ':'Shihni ')+h+'.'},
   noTemp:["Asnjë model nuk punon deri në këtë temperaturë. Na shkruani dhe e shohim bashkë.","No model works down to this temperature. Write to us and we look at it together."],
-  tooBig:function(m){var h='<a class="text-link" href="chillers.html">'+(EN?'the chillers':'chillerët')+'</a>';return EN?'This is more than the models that match your choices can give (up to '+m+' kW). Write to us, or see '+h+'.':'Kjo fuqi kalon modelet që përputhen me zgjedhjet tuaja (deri '+m+' kW). Na shkruani, ose shihni '+h+'.'},
-  tooSmall:function(m){var h='<a class="text-link" href="kondicionere-split.html">'+(EN?'split air conditioners':'kondicionerët split')+'</a>';return EN?'This is less than half of our smallest matching model ('+m+' kW), which would be too large. Write to us, or see '+h+'.':'Kjo fuqi është më pak se gjysma e modelit tonë më të vogël që përputhet ('+m+' kW), i cili do të ishte shumë i madh. Na shkruani, ose shihni '+h+'.'},
+  tooBig:function(m){var h='<a class="text-link" href="chillers">'+(EN?'the chillers':'chillerët')+'</a>';return EN?'This is more than the models that match your choices can give (up to '+m+' kW). Write to us, or see '+h+'.':'Kjo fuqi kalon modelet që përputhen me zgjedhjet tuaja (deri '+m+' kW). Na shkruani, ose shihni '+h+'.'},
+  tooSmall:function(m){var h='<a class="text-link" href="kondicionere-split">'+(EN?'split air conditioners':'kondicionerët split')+'</a>';return EN?'This is less than half of our smallest matching model ('+m+' kW), which would be too large. Write to us, or see '+h+'.':'Kjo fuqi është më pak se gjysma e modelit tonë më të vogël që përputhet ('+m+' kW), i cili do të ishte shumë i madh. Na shkruani, ose shihni '+h+'.'},
   noneFit:["Në konfigurimin e zgjedhur, kalkulatori nuk gjeti model të përshtatshëm në listën e tij. Na dërgoni kërkesën për shqyrtim teknik.","The calculator found no suitable model in its list for the selected configuration. Send us your requirements for technical review."],
   bad:["Plotësoni fushat e shënuara me të kuqe për të parë rezultatin.","Fill in the fields marked in red to see the result."],
   /* the package's disclaimer, then the two method facts it does not cover (capacity conditions, SCOP source) */
@@ -174,7 +174,7 @@ var T={
   kWhyScop:function(s){return 'SCOP '+s+(EN?' in heating (average climate)':' në ngrohje (klimë mesatare)')},
   kWhyLow:function(t){return EN?'Heats down to '+t+'°C outside, as in the product table':'Ngroh deri në '+t+'°C jashtë, sipas tabelës së produktit'},
   kTooBig:function(){
-    var vrf='<a class="text-link" href="vrf.html">'+(EN?'the VRF systems':'sistemet VRF')+'</a>';
+    var vrf='<a class="text-link" href="vrf">'+(EN?'the VRF systems':'sistemet VRF')+'</a>';
     return EN?'For rooms over 80 m² we have no ready recommendation. Write to us and we help you choose, or see '+vrf+'.':'Për dhoma mbi 80 m² nuk kemi rekomandim të gatshëm. Na shkruani dhe ju ndihmojmë me zgjedhjen, ose shihni '+vrf+'.';
   },
   kNoType:function(btu){return EN?'We have no '+btu+' or larger model of the type you chose. Try another unit type, or write to us.':'Nuk kemi model '+btu+' ose më të fuqishëm të llojit që keni zgjedhur. Provoni një lloj tjetër njësie, ose na shkruani.'},
@@ -274,7 +274,7 @@ function validate(a){
 function prodHtml(it,i,a,R,P){
   /* the title keeps the model's own size (as on its page); the output it is matched on shows in the specs and the reasons.
      The buffer tank follows the pump's size, as the client's rule says. */
-  var p=it.p,two=it.n===2,k=a.emit==='rad'?1:0,need=num(R.need),h=num(heatOf(p,k)),cap=num(it.cap),name=(two?'2 × ':'')+L(p.name),page=p.id+'.html',t=P.tank,b=bufferFor(p.h*it.n,it.n,a.area),
+  var p=it.p,two=it.n===2,k=a.emit==='rad'?1:0,need=num(R.need),h=num(heatOf(p,k)),cap=num(it.cap),name=(two?'2 × ':'')+L(p.name),page=p.id,t=P.tank,b=bufferFor(p.h*it.n,it.n,a.area),
       why=[two?T.whyPair(h,cap,need,k):T.whyHeat(h,need,k),T.whyScop[k](num(p.scop[k]))];
   if(a.tank==='int')why.push(!p.conf?L(T.whyIntNo):two?T.whyIntPair(p.tank):T.whyInt(p.tank,Math.round(p.tank/45)));
   if(t)why.push(T.whyExt(t.l,Math.round(t.l/45)));
@@ -284,8 +284,8 @@ function prodHtml(it,i,a,R,P){
   return '<li class="rp" data-key="'+esc(keyOf(it))+'"><a class="rp-img" href="'+page+'" tabindex="-1" aria-hidden="true"><img src="'+ROOT+'assets/products/'+p.img+'" width="840" height="560" loading="lazy" alt=""></a><div class="rp-body">'+
     '<p class="rp-top"><span class="pkick">'+p.kind+'</span>'+(i===0&&!it.low&&it.cap<R.need*1.5?'<span class="rp-best">'+L(T.best)+'</span>':'')+'<button class="rp-pick" type="button" aria-pressed="false">'+L(T.pick)+'</button></p>'+
     '<h4 class="rp-name"><a href="'+page+'">'+esc(name)+', '+num(p.h)+' kW</a></h4>'+
-    (t?'<p class="rp-tank"><a href="'+t.id+'.html">'+esc(T.plus(t.n,t.l))+'</a></p>':'')+
-    (b?'<p class="rp-tank"><a href="'+b.id+'.html">'+esc(T.plusBuf(b.n,num(b.l)))+'</a></p>':'')+
+    (t?'<p class="rp-tank"><a href="'+t.id+'">'+esc(T.plus(t.n,t.l))+'</a></p>':'')+
+    (b?'<p class="rp-tank"><a href="'+b.id+'">'+esc(T.plusBuf(b.n,num(b.l)))+'</a></p>':'')+
     '<dl class="pspecs">'+specs+'</dl>'+
     '<p class="rp-whyh">'+L(T.why)+'</p><ul class="rp-why"><li>'+why.map(esc).join('</li><li>')+'</li></ul>'+
     (it.low?'<p class="rp-warn">'+esc(T.low(num(it.low),need,two))+'</p>':'')+
@@ -396,7 +396,7 @@ function acKey(it){return it.p.id+'|'+it.s[0]+'|'+it.s[1]}
 function acName(it){return L(it.p.n)+', '+num(it.c)+' kW'}
 function acCodes(s){return s[0]+' + '+s[1]}
 function acCard(it,i,a,R){
-  var page=it.p.id+'.html',why=[R.offer?T.kWhyUp(T.btu(R.offer),T.btu(R.cls)):T.kWhyClass(T.btu(R.cls),T.band(R.lo,R.hi))];
+  var page=it.p.id,why=[R.offer?T.kWhyUp(T.btu(R.offer),T.btu(R.cls)):T.kWhyClass(T.btu(R.cls),T.band(R.lo,R.hi))];
   if(it.s[4])why.push(T.kWhySeer(num(it.s[4])));
   if(it.s[5])why.push(T.kWhyScop(num(it.s[5])));
   if(it.s[6]!==null)why.push(T.kWhyLow(deg(it.s[6])));
@@ -702,7 +702,7 @@ var MODES={
 };
 /* Each calculator has its own page since 25 Nov 2026 (client request): the air conditioner page is the one with a room area.
    For one day the air conditioner sat on this page behind #kondicioner / #air-conditioner: such a link goes to its page. */
-if(!$id('c-karea')&&/^#(kondicioner|klima|air-conditioner)$/i.test(location.hash)){location.replace('kalkulatori-kondicionerit.html');return}
+if(!$id('c-karea')&&/^#(kondicioner|klima|air-conditioner)$/i.test(location.hash)){location.replace('kalkulatori-kondicionerit');return}
 mode=$id('c-karea')?'ac':'hp';
 render();
 })();
