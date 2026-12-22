@@ -1,8 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://comfort-clima.com/aertesi-aer-slim-evo</loc>
+    <loc>https://comfort-clima.com/aertesi</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/aertesi</loc>
     <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/aertesi-aer-slim-evo</loc>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-aer-slim-evo"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-aer-slim-evo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-aer-slim-evo"/>
@@ -15,8 +29,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-aer-slim-evo"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/aertesi-brezza-big</loc>
+    <loc>https://comfort-clima.com/aertesi-brezza</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-brezza"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-brezza"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-brezza"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/aertesi-brezza</loc>
     <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-brezza"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-brezza"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-brezza"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/aertesi-brezza-big</loc>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-brezza-big"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-brezza-big"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-brezza-big"/>
@@ -30,7 +58,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/aertesi-brezza-vdi</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-brezza-vdi"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-brezza-vdi"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-brezza-vdi"/>
@@ -43,22 +71,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-brezza-vdi"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/aertesi-brezza</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-brezza"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-brezza"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-brezza"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/aertesi-brezza</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-brezza"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-brezza"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-brezza"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/aertesi-shs-c-evo</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-shs-c-evo"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-shs-c-evo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-shs-c-evo"/>
@@ -72,7 +86,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/aertesi-soffio-soffio-hp</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-soffio-soffio-hp"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-soffio-soffio-hp"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-soffio-soffio-hp"/>
@@ -86,7 +100,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/aertesi-zefiro</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-zefiro"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-zefiro"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-zefiro"/>
@@ -97,20 +111,6 @@
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi-zefiro"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi-zefiro"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi-zefiro"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/aertesi</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/aertesi</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/aertesi"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/aertesi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/aertesi"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/ahu</loc>
@@ -139,6 +139,20 @@
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/chillers"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/chillers"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/chillers"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/cvsair</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/cvsair"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/cvsair"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/cvsair"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/cvsair</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/cvsair"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/cvsair"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/cvsair"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/cvsair-axial-jet-fan</loc>
@@ -253,18 +267,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/cvsair-vertical-axial-roof-fan"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/cvsair</loc>
+    <loc>https://comfort-clima.com/dogu</loc>
     <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/cvsair"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/cvsair"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/cvsair"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/en/cvsair</loc>
+    <loc>https://comfort-clima.com/en/dogu</loc>
     <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/cvsair"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/cvsair"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/cvsair"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/dogu-aca</loc>
@@ -380,7 +394,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/dogu-ahu</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-ahu"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-ahu"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-ahu"/>
@@ -771,20 +785,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-gfp"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/dogu-gld-r</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-gld-r"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-gld-r"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-gld-r"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/dogu-gld-r</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-gld-r"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-gld-r"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-gld-r"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/dogu-gld</loc>
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-gld"/>
@@ -797,6 +797,20 @@
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-gld"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-gld"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-gld"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/dogu-gld-r</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-gld-r"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-gld-r"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-gld-r"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/dogu-gld-r</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-gld-r"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-gld-r"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-gld-r"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/dogu-gsk</loc>
@@ -870,7 +884,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/dogu-hpgk</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-hpgk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-hpgk"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-hpgk"/>
@@ -884,7 +898,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/dogu-igk</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-igk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-igk"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-igk"/>
@@ -926,7 +940,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/dogu-oad</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-oad"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-oad"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-oad"/>
@@ -940,7 +954,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/dogu-oak</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-oak"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-oak"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-oak"/>
@@ -1248,7 +1262,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/dogu-rter</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu-rter"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu-rter"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-rter"/>
@@ -1457,22 +1471,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu-vks"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/dogu</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/dogu</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/dogu"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/dogu"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/dogu"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/fan-coil</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fan-coil"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fan-coil"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fan-coil"/>
@@ -1483,6 +1483,20 @@
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fan-coil"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fan-coil"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fan-coil"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-j-iv</loc>
@@ -1500,7 +1514,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-j-ivl</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-j-ivl"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-j-ivl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-j-ivl"/>
@@ -1528,7 +1542,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-j-v</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-j-v"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-j-v"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-j-v"/>
@@ -1542,7 +1556,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-j-vl</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-j-vl"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-j-vl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-j-vl"/>
@@ -1570,7 +1584,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-1-way-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-1-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-1-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-1-way-cassette"/>
@@ -1584,7 +1598,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-ceiling</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-ceiling"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-ceiling"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-ceiling"/>
@@ -1598,7 +1612,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-high-efficiency</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-high-efficiency"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-circular-cassette-high-efficiency"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-high-efficiency"/>
@@ -1612,7 +1626,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-large</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-large"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-circular-cassette-large"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-large"/>
@@ -1626,7 +1640,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-slim</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-slim"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-circular-cassette-slim"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-slim"/>
@@ -1639,22 +1653,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-circular-cassette-slim"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/fujitsu-airstage-r32-compact-cassette-high-efficiency</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-compact-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette"/>
@@ -1667,8 +1667,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/fujitsu-airstage-r32-compact-wall</loc>
+    <loc>https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-airstage-r32-compact-cassette-high-efficiency</loc>
     <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-cassette-high-efficiency"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-airstage-r32-compact-wall</loc>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-wall"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-compact-wall"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-compact-wall"/>
@@ -1682,7 +1696,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-floor</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-floor"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-floor"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-floor"/>
@@ -1696,7 +1710,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-high-static-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-high-static-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-high-static-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-high-static-duct"/>
@@ -1710,7 +1724,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-large-wall</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-large-wall"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-large-wall"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-large-wall"/>
@@ -1724,7 +1738,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-low-static-duct-high-efficiency</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-low-static-duct-high-efficiency"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-low-static-duct-high-efficiency"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-low-static-duct-high-efficiency"/>
@@ -1737,22 +1751,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-low-static-duct-high-efficiency"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/fujitsu-airstage-r32-medium-static-duct-high-efficiency</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-medium-static-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct"/>
@@ -1765,8 +1765,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/fujitsu-airstage-r32-mini-duct</loc>
+    <loc>https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-airstage-r32-medium-static-duct-high-efficiency</loc>
     <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-medium-static-duct-high-efficiency"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-airstage-r32-mini-duct</loc>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-mini-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-mini-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-mini-duct"/>
@@ -1780,7 +1794,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-slim-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-slim-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-slim-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-slim-duct"/>
@@ -1794,7 +1808,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r32-wall-j-vs-j-vl</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r32-wall-j-vs-j-vl"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r32-wall-j-vs-j-vl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r32-wall-j-vs-j-vl"/>
@@ -1808,7 +1822,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-1-way-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-1-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-1-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-1-way-cassette"/>
@@ -1822,7 +1836,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-3d-flow-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-3d-flow-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-3d-flow-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-3d-flow-cassette"/>
@@ -1836,7 +1850,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-ceiling</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-ceiling"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-ceiling"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-ceiling"/>
@@ -1850,7 +1864,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-circular-cassette-large</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-circular-cassette-large"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-circular-cassette-large"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-circular-cassette-large"/>
@@ -1864,7 +1878,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-circular-cassette-slim</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-circular-cassette-slim"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-circular-cassette-slim"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-circular-cassette-slim"/>
@@ -1878,7 +1892,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-compact-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-compact-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-compact-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-compact-cassette"/>
@@ -1892,7 +1906,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-compact-floor</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-compact-floor"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-compact-floor"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-compact-floor"/>
@@ -1906,7 +1920,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-duct-high-efficiency</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-duct-high-efficiency"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-duct-high-efficiency"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-duct-high-efficiency"/>
@@ -1920,7 +1934,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-high-static-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-high-static-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-high-static-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-high-static-duct"/>
@@ -1934,7 +1948,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-medium-static-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-medium-static-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-medium-static-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-medium-static-duct"/>
@@ -1948,7 +1962,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-mini-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-mini-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-mini-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-mini-duct"/>
@@ -1962,7 +1976,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-slim-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-slim-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-slim-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-slim-duct"/>
@@ -1976,7 +1990,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-r410a-wall</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-r410a-wall"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-r410a-wall"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-r410a-wall"/>
@@ -1990,7 +2004,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-v-iv</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-v-iv"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-v-iv"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-v-iv"/>
@@ -2004,7 +2018,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-vr-iv</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-vr-iv"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-vr-iv"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-vr-iv"/>
@@ -2018,7 +2032,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-airstage-vu-v</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-airstage-vu-v"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-airstage-vu-v"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-airstage-vu-v"/>
@@ -2032,7 +2046,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-ceiling-krta</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-ceiling-krta"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-ceiling-krta"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-ceiling-krta"/>
@@ -2046,7 +2060,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-circular-flow-cassette-krlb</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-circular-flow-cassette-krlb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-circular-flow-cassette-krlb"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-circular-flow-cassette-krlb"/>
@@ -2060,7 +2074,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-compact-cassette-kvla</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-compact-cassette-kvla"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-compact-cassette-kvla"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-compact-cassette-kvla"/>
@@ -2074,7 +2088,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-designer-kj</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-designer-kj"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-designer-kj"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-designer-kj"/>
@@ -2088,7 +2102,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-duct-kmla</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-duct-kmla"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-duct-kmla"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-duct-kmla"/>
@@ -2102,7 +2116,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-duct-kmtap</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-duct-kmtap"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-duct-kmtap"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-duct-kmtap"/>
@@ -2116,7 +2130,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-eco-klcbl</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-eco-klcbl"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-eco-klcbl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-eco-klcbl"/>
@@ -2130,7 +2144,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-eco-kltbl</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-eco-kltbl"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-eco-kltbl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-eco-kltbl"/>
@@ -2144,7 +2158,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-eco-knca</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-eco-knca"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-eco-knca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-eco-knca"/>
@@ -2158,7 +2172,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-floor-kvca</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-floor-kvca"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-floor-kvca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-floor-kvca"/>
@@ -2172,7 +2186,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-high-static-pressure-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-high-static-pressure-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-high-static-pressure-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-high-static-pressure-duct"/>
@@ -2186,175 +2200,329 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-monobloc-comfort-control-box</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-monobloc-comfort-control-box"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-monobloc-comfort-control-box"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-monobloc-comfort-control-box"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-monobloc-comfort-control-box</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-monobloc-comfort-control-box"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-monobloc-comfort-control-box"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-monobloc-comfort-control-box"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-monobloc-comfort-wall-unit</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-monobloc-comfort-wall-unit"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-monobloc-comfort-wall-unit"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-monobloc-comfort-wall-unit"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-monobloc-comfort-wall-unit</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-monobloc-comfort-wall-unit"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-monobloc-comfort-wall-unit"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-monobloc-comfort-wall-unit"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-monobloc-comfort-with-tank</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-monobloc-comfort-with-tank"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-monobloc-comfort-with-tank"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-monobloc-comfort-with-tank"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-monobloc-comfort-with-tank</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-monobloc-comfort-with-tank"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-monobloc-comfort-with-tank"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-monobloc-comfort-with-tank"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-multi-aoeg14kbca2</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg14kbca2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg14kbca2"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg14kbca2"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-multi-aoeg14kbca2</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg14kbca2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg14kbca2"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg14kbca2"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-multi-aoeg18kbca2</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg18kbca2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg18kbca2"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg18kbca2"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-multi-aoeg18kbca2</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg18kbca2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg18kbca2"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg18kbca2"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-multi-aoeg18kbca3</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg18kbca3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg18kbca3"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg18kbca3"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-multi-aoeg18kbca3</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg18kbca3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg18kbca3"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg18kbca3"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-multi-aoeg24kbca3</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg24kbca3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg24kbca3"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg24kbca3"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-multi-aoeg24kbca3</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg24kbca3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg24kbca3"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg24kbca3"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-multi-aoeg30kbta4</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg30kbta4"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg30kbta4"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg30kbta4"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-multi-aoeg30kbta4</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg30kbta4"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg30kbta4"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg30kbta4"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-multi-aoeg36kbta5</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg36kbta5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg36kbta5"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg36kbta5"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-multi-aoeg36kbta5</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeg36kbta5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeg36kbta5"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeg36kbta5"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-multi-aoeh14kacb2</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeh14kacb2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeh14kacb2"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeh14kacb2"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-multi-aoeh14kacb2</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeh14kacb2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeh14kacb2"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeh14kacb2"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-multi-aoeh18kacb2</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeh18kacb2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeh18kacb2"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeh18kacb2"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-multi-aoeh18kacb2</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeh18kacb2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeh18kacb2"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeh18kacb2"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-multi-aoeh18kacb3</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeh18kacb3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeh18kacb3"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeh18kacb3"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-multi-aoeh18kacb3</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-aoeh18kacb3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-aoeh18kacb3"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-aoeh18kacb3"/>
   </url>
   <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-kllap</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kllap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kllap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kllap"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-kllap</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kllap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kllap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kllap"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-kltbl</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kltbl"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kltbl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kltbl"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-kltbl</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kltbl"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kltbl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kltbl"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-kmcg</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kmcg"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kmcg"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kmcg"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-kmcg</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kmcg"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kmcg"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kmcg"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-kmlb</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kmlb"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kmlb"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kmlb"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-kmlb</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kmlb"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kmlb"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kmlb"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-kmtap</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kmtap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kmtap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kmtap"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-kmtap</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kmtap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kmtap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kmtap"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-kmte</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kmte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kmte"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kmte"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-kmte</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kmte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kmte"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kmte"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-knca</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-knca"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-knca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-knca"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-knca</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-knca"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-knca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-knca"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-krta</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-krta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-krta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-krta"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-krta</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-krta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-krta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-krta"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-kslap</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kslap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kslap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kslap"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-kslap</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kslap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kslap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kslap"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-kvca</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kvca"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kvca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kvca"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-kvca</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kvca"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kvca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kvca"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/fujitsu-multi-indoor-kvla</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kvla"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kvla"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kvla"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-multi-indoor-kvla</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-multi-indoor-kvla"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-multi-indoor-kvla"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-multi-indoor-kvla"/>
+  </url>
+  <url>
     <loc>https://comfort-clima.com/fujitsu-slim-duct-kllap</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-slim-duct-kllap"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-slim-duct-kllap"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-slim-duct-kllap"/>
@@ -2367,64 +2535,64 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-slim-duct-kllap"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-comfort-r32-with-tank"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/fujitsu-split-comfort-r32-with-tank</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-comfort-r32-with-tank"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/fujitsu-split-comfort-r32</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-comfort-r32"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-comfort-r32"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-comfort-r32"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-split-comfort-r32</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-comfort-r32"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-comfort-r32"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-comfort-r32"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-high-power-r32-with-tank"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank"/>
+    <loc>https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-comfort-r32-with-tank"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/en/fujitsu-split-high-power-r32-with-tank</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-high-power-r32-with-tank"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank"/>
+    <loc>https://comfort-clima.com/en/fujitsu-split-comfort-r32-with-tank</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-comfort-r32-with-tank"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-comfort-r32-with-tank"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-split-high-power-r32</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-high-power-r32"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-high-power-r32"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-high-power-r32"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/fujitsu-split-high-power-r32</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-high-power-r32"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-high-power-r32"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-high-power-r32"/>
   </url>
   <url>
+    <loc>https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-high-power-r32-with-tank"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/fujitsu-split-high-power-r32-with-tank</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-split-high-power-r32-with-tank"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-split-high-power-r32-with-tank"/>
+  </url>
+  <url>
     <loc>https://comfort-clima.com/fujitsu-standard-kmcg</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-standard-kmcg"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-standard-kmcg"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-standard-kmcg"/>
@@ -2438,7 +2606,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-standard-kmtb</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-standard-kmtb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-standard-kmtb"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-standard-kmtb"/>
@@ -2452,7 +2620,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/fujitsu-standard-kmtgl</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-standard-kmtgl"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-standard-kmtgl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-standard-kmtgl"/>
@@ -2463,20 +2631,6 @@
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu-standard-kmtgl"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu-standard-kmtgl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu-standard-kmtgl"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/fujitsu</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/fujitsu</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/fujitsu"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/fujitsu"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/fujitsu"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/grila-difuzore</loc>
@@ -2493,15 +2647,29 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/grila-difuzore"/>
   </url>
   <url>
+    <loc>https://comfort-clima.com/haier</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier"/>
+  </url>
+  <url>
     <loc>https://comfort-clima.com/haier-ceiling-floor</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-ceiling-floor"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-ceiling-floor"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-ceiling-floor"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/haier-ceiling-floor</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-ceiling-floor"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-ceiling-floor"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-ceiling-floor"/>
@@ -2522,7 +2690,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-console</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-console"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-console"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-console"/>
@@ -2549,74 +2717,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-easy-mrv"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/haier-expert-nordic</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-expert-nordic"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-expert-nordic"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-expert-nordic"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/haier-expert-nordic</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-expert-nordic"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-expert-nordic"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-expert-nordic"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/haier-expert</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-expert"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-expert"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-expert"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/haier-expert</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-expert"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-expert"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-expert"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/haier-flair</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-flair"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-flair"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-flair"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/haier-flair</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-flair"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-flair"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-flair"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/haier-flexis-plus</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-flexis-plus"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-flexis-plus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-flexis-plus"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/haier-flexis-plus</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-flexis-plus"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-flexis-plus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-flexis-plus"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/haier-modular-chiller-r32</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-modular-chiller-r32"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-modular-chiller-r32"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-modular-chiller-r32"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/haier-modular-chiller-r32</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-modular-chiller-r32"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-modular-chiller-r32"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-modular-chiller-r32"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-modular-chiller</loc>
@@ -2631,6 +2757,20 @@
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-modular-chiller"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-modular-chiller"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-modular-chiller"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-modular-chiller-r32</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-modular-chiller-r32"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-modular-chiller-r32"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-modular-chiller-r32"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-modular-chiller-r32</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-modular-chiller-r32"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-modular-chiller-r32"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-modular-chiller-r32"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-monobloc-r290</loc>
@@ -2662,7 +2802,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-5-rc</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-5-rc"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-5-rc"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-5-rc"/>
@@ -2673,6 +2813,20 @@
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-5-rc"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-5-rc"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-5-rc"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-mrv7s</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv7s"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv7s"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv7s"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-mrv7s</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv7s"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv7s"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv7s"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-ahu</loc>
@@ -2690,7 +2844,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-built-in-console</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-built-in-console"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-built-in-console"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-built-in-console"/>
@@ -2704,7 +2858,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-cassette-620</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-cassette-620"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-cassette-620"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-cassette-620"/>
@@ -2718,7 +2872,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-ceiling-floor</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-ceiling-floor"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-ceiling-floor"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-ceiling-floor"/>
@@ -2732,7 +2886,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-compact-duct-90-pa</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-compact-duct-90-pa"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-compact-duct-90-pa"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-compact-duct-90-pa"/>
@@ -2746,7 +2900,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-fixed-airflow-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-fixed-airflow-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-fixed-airflow-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-fixed-airflow-duct"/>
@@ -2760,7 +2914,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-floor-console</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-floor-console"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-floor-console"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-floor-console"/>
@@ -2774,7 +2928,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-fresh-air-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-fresh-air-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-fresh-air-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-fresh-air-duct"/>
@@ -2788,7 +2942,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-high-static-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-high-static-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-high-static-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-high-static-duct"/>
@@ -2816,7 +2970,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-medium-static-duct-200-pa</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-medium-static-duct-200-pa"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-medium-static-duct-200-pa"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-medium-static-duct-200-pa"/>
@@ -2830,7 +2984,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-one-way-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-one-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-one-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-one-way-cassette"/>
@@ -2844,7 +2998,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-round-flow-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-round-flow-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-round-flow-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-round-flow-cassette"/>
@@ -2858,7 +3012,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-s-ii</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-s-ii"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-s-ii"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-s-ii"/>
@@ -2872,7 +3026,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-slim-duct-40-pa</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-slim-duct-40-pa"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-slim-duct-40-pa"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-slim-duct-40-pa"/>
@@ -2886,7 +3040,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-two-way-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-two-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-two-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-two-way-cassette"/>
@@ -2900,7 +3054,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-w</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-w"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-w"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-w"/>
@@ -2914,7 +3068,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-mrv-wall-mounted</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv-wall-mounted"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv-wall-mounted"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-wall-mounted"/>
@@ -2927,169 +3081,309 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv-wall-mounted"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/haier-mrv7s</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv7s"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv7s"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv7s"/>
+    <loc>https://comfort-clima.com/haier-multi-2u40s2sm1fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-2u40s2sm1fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-2u40s2sm1fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-2u40s2sm1fa"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/en/haier-mrv7s</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-mrv7s"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-mrv7s"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-mrv7s"/>
+    <loc>https://comfort-clima.com/en/haier-multi-2u40s2sm1fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-2u40s2sm1fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-2u40s2sm1fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-2u40s2sm1fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-2u50s2sm1fa-3</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-2u50s2sm1fa-3"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-2u50s2sm1fa-3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-2u50s2sm1fa-3"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-2u50s2sm1fa-3</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-2u50s2sm1fa-3"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-2u50s2sm1fa-3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-2u50s2sm1fa-3"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-3u55s2sr5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-3u55s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-3u55s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-3u55s2sr5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-3u55s2sr5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-3u55s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-3u55s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-3u55s2sr5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-3u70s2sr5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-3u70s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-3u70s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-3u70s2sr5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-3u70s2sr5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-3u70s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-3u70s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-3u70s2sr5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-4u75s2sr5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-4u75s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-4u75s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-4u75s2sr5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-4u75s2sr5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-4u75s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-4u75s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-4u75s2sr5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-4u85s2sr5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-4u85s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-4u85s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-4u85s2sr5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-4u85s2sr5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-4u85s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-4u85s2sr5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-4u85s2sr5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-5u105s2ss5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-5u105s2ss5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-5u105s2ss5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-5u105s2ss5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-5u105s2ss5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-5u105s2ss5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-5u105s2ss5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-5u105s2ss5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-5u125s2sn1fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-5u125s2sn1fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-5u125s2sn1fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-5u125s2sn1fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-5u125s2sn1fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-5u125s2sn1fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-5u125s2sn1fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-5u125s2sn1fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-5u90s2ss5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-5u90s2ss5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-5u90s2ss5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-5u90s2ss5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-5u90s2ss5fa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-5u90s2ss5fa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-5u90s2ss5fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-5u90s2ss5fa"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-indoor-ceiling-floor</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-ceiling-floor"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-ceiling-floor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-ceiling-floor"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-indoor-ceiling-floor</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-ceiling-floor"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-ceiling-floor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-ceiling-floor"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-indoor-console</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-console"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-console"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-console"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-indoor-console</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-console"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-console"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-console"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-indoor-expert</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-expert"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-expert"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-expert"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-indoor-expert</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-expert"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-expert"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-expert"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-indoor-flexis-plus</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-flexis-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-flexis-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-flexis-plus"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-indoor-flexis-plus</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-flexis-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-flexis-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-flexis-plus"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-indoor-one-way-cassette</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-one-way-cassette"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-one-way-cassette"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-one-way-cassette"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-indoor-one-way-cassette</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-one-way-cassette"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-one-way-cassette"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-one-way-cassette"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-indoor-pearl-premium</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-pearl-premium"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-pearl-premium"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-pearl-premium"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-indoor-pearl-premium</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-pearl-premium"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-pearl-premium"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-pearl-premium"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-indoor-revive-plus</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-revive-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-revive-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-revive-plus"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-indoor-revive-plus</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-revive-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-revive-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-revive-plus"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/haier-multi-indoor-slim-duct</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-slim-duct"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-slim-duct"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-slim-duct"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/haier-multi-indoor-slim-duct</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-multi-indoor-slim-duct"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-multi-indoor-slim-duct"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-multi-indoor-slim-duct"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/haier-one-way-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-one-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-one-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-one-way-cassette"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/haier-one-way-cassette</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-one-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-one-way-cassette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-one-way-cassette"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/haier-pearl-nordic</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-pearl-nordic"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-pearl-nordic"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-pearl-nordic"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/haier-pearl-nordic</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-pearl-nordic"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-pearl-nordic"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-pearl-nordic"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/haier-pearl-premium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-pearl-premium"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-pearl-premium"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-pearl-premium"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/haier-pearl-premium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-pearl-premium"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-pearl-premium"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-pearl-premium"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/haier-pearl-r290</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-pearl-r290"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-pearl-r290"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-pearl-r290"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/haier-pearl-r290</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-pearl-r290"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-pearl-r290"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-pearl-r290"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/haier-revive-plus</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-revive-plus"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-revive-plus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-revive-plus"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/haier-revive-plus</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-revive-plus"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-revive-plus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-revive-plus"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/haier-serene</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-serene"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-serene"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-serene"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/haier-serene</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-serene"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-serene"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-serene"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/haier-slim-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-slim-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-slim-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-slim-duct"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/haier-slim-duct</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier-slim-duct"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier-slim-duct"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier-slim-duct"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/haier</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/haier</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/haier"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/haier"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/haier"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/hec-tide</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/hec-tide"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/hec-tide"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/hec-tide"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/hec-tide</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/hec-tide"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/hec-tide"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/hec-tide"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/hec</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/hec"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/hec"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/hec"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/hec</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/hec"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/hec"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/hec"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/"/>
@@ -3109,74 +3403,74 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kalkulatori"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/kalkulatori-kondicionerit</loc>
-    <lastmod>2026-11-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kalkulatori-kondicionerit"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kalkulatori-kondicionerit"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kalkulatori-kondicionerit"/>
+    <loc>https://comfort-clima.com/kalkulatori-klimes</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kalkulatori-klimes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kalkulatori-klimes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kalkulatori-klimes"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/en/kalkulatori-kondicionerit</loc>
-    <lastmod>2026-11-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kalkulatori-kondicionerit"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kalkulatori-kondicionerit"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kalkulatori-kondicionerit"/>
+    <loc>https://comfort-clima.com/en/kalkulatori-klimes</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kalkulatori-klimes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kalkulatori-klimes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kalkulatori-klimes"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/kondicionere-split</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kondicionere-split"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kondicionere-split"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kondicionere-split"/>
+    <loc>https://comfort-clima.com/kerko-oferte</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kerko-oferte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kerko-oferte"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kerko-oferte"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/en/kondicionere-split</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kondicionere-split"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kondicionere-split"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kondicionere-split"/>
+    <loc>https://comfort-clima.com/en/kerko-oferte</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kerko-oferte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kerko-oferte"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kerko-oferte"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/kondicioner%C3%AB</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kondicioner%C3%AB"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kondicioner%C3%AB"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kondicioner%C3%AB"/>
+    <loc>https://comfort-clima.com/klima</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/klima"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/klima"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/klima"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/en/kondicioner%C3%AB</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/kondicioner%C3%AB"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/kondicioner%C3%AB"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/kondicioner%C3%AB"/>
+    <loc>https://comfort-clima.com/en/klima</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/klima"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/klima"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/klima"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/klima-split</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/klima-split"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/klima-split"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/klima-split"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/klima-split</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/klima-split"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/klima-split"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/klima-split"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/multi-split</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/multi-split"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/multi-split"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/multi-split"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/multi-split</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/multi-split"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/multi-split"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/multi-split"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/oerre-ghost-u</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/oerre-ghost-u"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/oerre-ghost-u"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/oerre-ghost-u"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/oerre-ghost-u</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/oerre-ghost-u"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/oerre-ghost-u"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/oerre-ghost-u"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/oerre</loc>
@@ -3193,32 +3487,74 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/oerre"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/pompa-termike</loc>
+    <loc>https://comfort-clima.com/oerre-ghost-u</loc>
     <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/oerre-ghost-u"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/oerre-ghost-u"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/oerre-ghost-u"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/oerre-ghost-u</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/oerre-ghost-u"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/oerre-ghost-u"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/oerre-ghost-u"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/pompa-termike</loc>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/pompa-termike"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/pompa-termike"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/pompa-termike"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/pompa-termike</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/pompa-termike"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/pompa-termike"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/pompa-termike"/>
   </url>
   <url>
+    <loc>https://comfort-clima.com/pompa-termike-klima-ventilim-kosove</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/pompa-termike-klima-ventilim-kosove"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/pompa-termike-klima-ventilim-kosove"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/pompa-termike-klima-ventilim-kosove"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/pompa-termike-klima-ventilim-kosove</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/pompa-termike-klima-ventilim-kosove"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/pompa-termike-klima-ventilim-kosove"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/pompa-termike-klima-ventilim-kosove"/>
+  </url>
+  <url>
     <loc>https://comfort-clima.com/produktet</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/produktet"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/produktet"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/produktet"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/en/produktet</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/produktet"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/produktet"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/produktet"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/pyetjet-me-te-shpeshta</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/pyetjet-me-te-shpeshta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/pyetjet-me-te-shpeshta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/pyetjet-me-te-shpeshta"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/pyetjet-me-te-shpeshta</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/pyetjet-me-te-shpeshta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/pyetjet-me-te-shpeshta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/pyetjet-me-te-shpeshta"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/rezervuare</loc>
@@ -3250,7 +3586,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/rreth-nesh</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/rreth-nesh"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/rreth-nesh"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/rreth-nesh"/>
@@ -3261,6 +3597,20 @@
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/rreth-nesh"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/rreth-nesh"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/rreth-nesh"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/tiki</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/tiki"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/tiki"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/tiki"/>
+  </url>
+  <url>
+    <loc>https://comfort-clima.com/en/tiki</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/tiki"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/tiki"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/tiki"/>
   </url>
   <url>
     <loc>https://comfort-clima.com/tiki-buffer-100</loc>
@@ -3347,20 +3697,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/tiki-space-300-s4"/>
   </url>
   <url>
-    <loc>https://comfort-clima.com/tiki</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/tiki"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/tiki"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/tiki"/>
-  </url>
-  <url>
-    <loc>https://comfort-clima.com/en/tiki</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/tiki"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/tiki"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/tiki"/>
-  </url>
-  <url>
     <loc>https://comfort-clima.com/ventilator</loc>
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/ventilator"/>
@@ -3390,7 +3726,7 @@
   </url>
   <url>
     <loc>https://comfort-clima.com/vrf</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="sq" href="https://comfort-clima.com/vrf"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfort-clima.com/en/vrf"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfort-clima.com/vrf"/>
