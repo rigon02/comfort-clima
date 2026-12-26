@@ -704,6 +704,8 @@ h1,h2,h3,h4{margin:0;font-family:var(--f);font-weight:var(--wh);color:inherit}
 .q-tip summary::-webkit-details-marker{display:none}
 .calc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-top:22px;border-top:1px solid var(--line)}
 .calc-see{display:none}
+/* the heading over the fields, the pair of the result's heading */
+.calc-form .calc-title{margin-bottom:clamp(26px,3vw,36px);font-size:clamp(1.75rem,1.3rem + 1.2vw,2.3rem);line-height:1.08;text-wrap:balance}
 /* the result */
 .res-title{font-weight:var(--wh);font-size:clamp(2rem,1.4rem + 1.6vw,2.8rem);line-height:1;letter-spacing:-.045em}
 .res-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:26px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
