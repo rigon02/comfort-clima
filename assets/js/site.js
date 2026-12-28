@@ -21,8 +21,8 @@ var TX=EN?{pause:'Pause animation',resume:'Resume animation',menuOpen:'Open menu
     subject:'Kërkesë për ofertë',lName:'Emri',lPhone:'Telefoni',lCo:'Kompania',lCity:'Qyteti',lType:'Lloji i klientit',lNeed:'Çfarë më duhet'};
 var root=document.documentElement;
 
-/* when RM above follows the system setting: the constant loops (the dotted ribbons, the floating) stop on a still
-   frame for visitors who ask for less motion, while the hero's products and names still change with a plain fade.
+/* when RM above follows the system setting: the constant loop (the dotted ribbons) stops on a still
+   frame for visitors who ask for less motion.
    Since 9 Dec 2026 RM never matches (client request), so everything moves for everyone; the play/pause button is
    hidden at the client's request (9 Dec 2026) */
 function onRM(fn){if(RM.addEventListener)RM.addEventListener('change',fn);else if(RM.addListener)RM.addListener(fn)}
@@ -61,7 +61,7 @@ $$('.nav-links > li > a').forEach(function(a){
   a.appendChild(s);
 });
 
-/* the background at the top of every page: ribbons of white dots that twist and flow like air, drawn over a
+/* the background at the top of every page but the home page: ribbons of white dots that twist and flow like air, drawn over a
    CSS gradient between the logo's two blues (#13498D to #37ABE0). Each ribbon is a grid of points; the side of a
    ribbon that faces you gets bigger, brighter dots, and where a ribbon turns edge-on the dots crowd into a bright line.
    head: the shorter header of the other pages, where the text sits on the left */
@@ -252,84 +252,46 @@ function Flag(cv,code){
   }};
 }
 
-/* hero: the dotted ribbons behind the text, and on the right nine products taking turns, floating, each with its
-   name as the headline (heat pump, heat recovery unit, air conditioner, fan coil, VRF, AHU, kitchen hood, buffer and
-   hot water tank; the order is the slides' order in the page), all at one scale (site.css "hero sizes").
-   They are shown as photographed and pick up the colours of the liquid around them. */
+/* hero (light since 26 Dec 2026, the client's choice): nine products take turns on one line, each with its name as the
+   headline (heat pump, heat recovery unit, air conditioner, fan coil, VRF, AHU, kitchen hood, buffer and hot water tank; the
+   order is the slides' order in the page), all at one scale (site.css "hero sizes"). On the wall behind them a house and a
+   building cut open (.nd in the page): the part where the product on show works lights up. data-k on a part names the
+   products it belongs to. */
 var hero0=$('.hero');
-if(hero0&&$('.liquid',hero0)){
-  var hBtn=$('.hero-pause',hero0),hCv=$('.liquid',hero0),hLiq=Waves(hCv);
-  var hL=14,hF=0,hLast=0,hRaf=null,hVisible=true,hPaused=false,hCache={},hFrame=0;
-  if(!hLiq)hero0.classList.add('no-gl');
-  var prod=$('.prod-float',hero0),prodShadow=$('.prod-shadow',hero0),prodBox=$('.hero-product',hero0);
-  /* the fan opening in each photo with a spinning fan: its centre and the matrix that turns a circle into the tilted ellipse, in photo pixels.
-     None since 9 Dec 2026: the Airstage outdoor unit (outer-unit.webp, whose fan turned on a canvas under its grille) gave its
-     place to the client's wall unit photo. Its entry was
-     {slide:'prod-air',cx:277.1,cy:499.9,m:[243.3,-34.1,-34.1,304.71],rf:.86,photoW:926}, with <canvas class="fan-spin" width="740" height="752"> in the slide */
-  var FANS=[];
-  var FAN={speed:210,blur:3.4};
-  var slides=$$('.prod-slide',hero0),slideOn=0,slideT=0,SLIDE_HOLD=5,slideOffTimer=null,titleOffTimer=null;
-  FANS.forEach(function(F){var s=$('.prod-slide.'+F.slide,hero0),c=s?$('.fan-spin',s):null;if(c){F.el=s;F.cv=c;F.ctx=c.getContext('2d')}});
-  var fTex=null,fA=0;
-  /* the fan, drawn once: three swept graphite blades on a dark well, and a hub */
-  function fanTexture(size){
-    var c=document.createElement('canvas');c.width=c.height=size;
-    var g=c.getContext('2d'),R=size/2;
-    g.translate(R,R);g.scale(R,R);
-    var bg=g.createRadialGradient(0,0,.15,0,0,1);
-    bg.addColorStop(0,'#1d1a17');bg.addColorStop(.75,'#110f0d');bg.addColorStop(1,'#0a0908');
-    g.fillStyle=bg;g.beginPath();g.arc(0,0,1,0,Math.PI*2);g.fill();
-    var r0=.2,r1=.97,i,r,k,a;
-    for(var b=0;b<3;b++){
-      g.save();g.rotate(b*Math.PI*2/3);
-      g.beginPath();
-      for(i=0;i<=24;i++){r=r0+(r1-r0)*i/24;k=(r-r0)/(r1-r0);a=.58*Math.pow(k,1.35);g.lineTo(r*Math.cos(a),r*Math.sin(a))}
-      g.arc(0,0,r1,.58,-.4,true);
-      for(i=24;i>=0;i--){r=r0+(r1-r0)*i/24;k=(r-r0)/(r1-r0);a=-.4*Math.pow(k,.85)-.16*(1-k);g.lineTo(r*Math.cos(a),r*Math.sin(a))}
-      g.closePath();
-      var lg=g.createLinearGradient(.25,-.35,.7,.45);
-      lg.addColorStop(0,'#77706a');lg.addColorStop(.42,'#3d3833');lg.addColorStop(1,'#1d1a17');
-      g.fillStyle=lg;g.fill();
-      g.lineWidth=.012;g.strokeStyle='rgba(226,216,200,.42)';g.stroke();
-      g.restore();
-    }
-    var hub=g.createRadialGradient(-.05,-.06,.02,0,0,.23);
-    hub.addColorStop(0,'#3d3833');hub.addColorStop(.7,'#1a1715');hub.addColorStop(1,'#0e0c0b');
-    g.fillStyle=hub;g.beginPath();g.arc(0,0,.22,0,Math.PI*2);g.fill();
-    g.lineWidth=.012;g.strokeStyle='rgba(214,204,190,.3)';g.beginPath();g.arc(0,0,.215,0,Math.PI*2);g.stroke();
-    g.fillStyle='#4a443e';g.beginPath();g.arc(0,0,.035,0,Math.PI*2);g.fill();
-    return c;
+if(hero0){
+  var hBtn=$('.hero-pause',hero0),prodBox=$('.hero-product',hero0),hFoot=$('.hero-foot',hero0);
+  var slides=$$('.prod-slide',hero0),slideOn=0,SLIDE_HOLD=5,slideOffTimer=null,titleOffTimer=null,hTimer=null,hVisible=true,hPaused=false;
+  var nd=$('.nd',hero0),ndCam=nd?$('.nd-cam',nd):null,ndParts=nd?$$('[data-k]',nd):[],ndView=nd?nd.getAttribute('viewBox'):'',ndPhone=matchMedia('(max-width:720px)');
+  /* the two buildings in the drawing (left, top, right, bottom) and the products that work in the house */
+  var ND_HOUSE=[0,96,424,335],ND_BLOCK=[436,50,944,335],ND_HOME={mono:1,air:1,buf:1,dhw:1};
+  function hTop(e){var y=0;while(e&&e!==hero0){y+=e.offsetTop;e=e.offsetParent}return y}
+  function hKey(){return slides[slideOn]?slides[slideOn].getAttribute('data-prod'):''}
+  function ndShow(){
+    if(!nd)return;
+    var k=hKey();
+    nd.setAttribute('data-on',k);
+    ndParts.forEach(function(p){p.classList.toggle('is-now',(' '+p.getAttribute('data-k')+' ').indexOf(' '+k+' ')>-1)});
+    ndFit();
   }
-  function fDrawOne(F){
-    var fCv=F.cv,fCtx=F.ctx,k=fCv.width/F.photoW,m=F.m;
-    fCtx.setTransform(1,0,0,1,0,0);fCtx.globalAlpha=1;fCtx.globalCompositeOperation='source-over';
-    fCtx.clearRect(0,0,fCv.width,fCv.height);
-    fCtx.setTransform(k,0,0,k,0,0);
-    fCtx.translate(F.cx,F.cy);fCtx.transform(m[0],m[2],m[1],m[3],0,0);fCtx.scale(F.rf,F.rf);
-    fCtx.save();
-    fCtx.beginPath();fCtx.arc(0,0,1.03,0,Math.PI*2);fCtx.clip();
-    fCtx.fillStyle='#0b0a09';fCtx.fill();
-    /* three copies a few degrees apart, averaged: the soft blur of blades in motion */
-    for(var j=0;j<3;j++){
-      fCtx.globalAlpha=1/(j+1);
-      fCtx.save();fCtx.rotate((fA-j*FAN.blur)*Math.PI/180);fCtx.drawImage(fTex,-1,-1,2,2);fCtx.restore();
-    }
-    /* light stays put while the blades pass through it */
-    fCtx.globalAlpha=.75;fCtx.globalCompositeOperation='overlay';
-    var lt=fCtx.createRadialGradient(.2,-.6,0,.2,-.6,1.1);
-    lt.addColorStop(0,'rgba(255,248,236,1)');lt.addColorStop(1,'rgba(255,248,236,0)');
-    fCtx.fillStyle=lt;fCtx.fillRect(-1.1,-1.1,2.2,2.2);
-    fCtx.restore();
-    fCtx.globalAlpha=1;fCtx.globalCompositeOperation='source-over';
+  /* on a phone the drawing stands above the product, never behind it: it comes closer to the building the product works in
+     and fills the room above that product, large over a low one, smaller over a tall one */
+  function ndFit(){
+    if(!nd)return;
+    if(!ndPhone.matches){nd.setAttribute('viewBox',ndView);ndCam.style.transform='';return}
+    var W=nd.clientWidth,H=nd.clientHeight,r=ND_HOME[hKey()]?ND_HOUSE:ND_BLOCK,rw=r[2]-r[0],rh=r[3]-r[1];
+    if(!W||!slides[slideOn])return;
+    var room=hTop(slides[slideOn])-parseFloat(getComputedStyle(nd).top)-12,s=Math.min(1,W/rw,room/rh);
+    var x=Math.max(0,Math.min(1200-W/s,(r[0]+r[2]-W/s)/2)),y=(room-rh*s)/2;
+    nd.setAttribute('viewBox','0 0 '+W+' '+H);
+    ndCam.style.transform='translate('+(-x*s).toFixed(1)+'px,'+(y-r[1]*s).toFixed(1)+'px) scale('+s.toFixed(4)+')';
   }
-  /* only the fans you can see are drawn: the one on show, and the one leaving during a switch */
-  function fDraw(){
-    if(!fTex)return;
-    FANS.forEach(function(F){var s=F.el;if(F.ctx&&s&&(s.classList.contains('is-on')||s.classList.contains('is-off')))fDrawOne(F)});
+  /* where the floor begins and where the headline stands (site.css) */
+  function hMeasure(){
+    if(hFoot&&h1){hero0.style.setProperty('--floor-y',hTop(hFoot)+'px');hero0.style.setProperty('--copy-y',hTop(h1)+'px')}
+    ndFit();
   }
-  if(FANS.some(function(F){return F.ctx})){fTex=fanTexture(512);FANS.forEach(function(F){if(F.cv)F.cv.classList.add('on')})}
-  /* the products take turns: each stays SLIDE_HOLD seconds, then the next one drifts in, and the headline changes
-     to its name at the same time */
+  /* the products take turns: each stays SLIDE_HOLD seconds, then the next one comes in, and the headline and the drawing
+     change with it */
   function hSwitch(){
     if(slides.length<2)return;
     var nx=(slideOn+1)%slides.length,cur=slides[slideOn],nxt=slides[nx];
@@ -343,65 +305,17 @@ if(hero0&&$('.liquid',hero0)){
       clearTimeout(titleOffTimer);titleOffTimer=setTimeout(function(){tc.classList.remove('is-off')},1400);
     }
     slideOn=nx;
-    if(prodBox)prodBox.setAttribute('data-slide',nxt.getAttribute('data-prod')||slideOn);
-    hMeasure();
+    if(prodBox)prodBox.setAttribute('data-slide',hKey()||slideOn);
+    ndShow();
   }
-  /* light from the background: sample the liquid beside, above and below the unit, ease toward it */
-  var LK=[[.5,.5],[.8,.06],[.82,.94]],lk=[[40,110,190],[70,160,220],[20,50,110]],LKV=['--lk-l','--lk-t','--lk-b'];
-  function hLight(){
-    var s=hLiq?hLiq.read(LK):null;
-    if(!s)return;
-    for(var i=0;i<3;i++){
-      /* brighten the sampled colour into light, but pull it a third of the way to grey so reds never turn pink */
-      var sr=s[i][0]*2.4,sg=s[i][1]*2.4,sb=s[i][2]*2.4,lum=.3*sr+.59*sg+.11*sb,tg=[sr,sg,sb];
-      for(var c=0;c<3;c++){var target=Math.min(235,tg[c]*.66+lum*.34);lk[i][c]+=(target-lk[i][c])*.25}
-      var v=Math.round(lk[i][0])+','+Math.round(lk[i][1])+','+Math.round(lk[i][2]);
-      if(hCache[LKV[i]]!==v){hCache[LKV[i]]=v;hero0.style.setProperty(LKV[i],v)}
-    }
-  }
-  /* floating: a slow bob with a little sway; the shadow below breathes with it */
-  function hFloat(){
-    if(!prod)return;
-    var y=Math.sin(hF*.85)*9+Math.sin(hF*.37+1.3)*4,r=Math.sin(hF*.55+.6)*.55;
-    prod.style.transform='translate3d(0,'+y.toFixed(2)+'px,0) rotate('+r.toFixed(3)+'deg)';
-    if(prodShadow){var u=(y+13)/26;prodShadow.style.transform='scale('+(1.04-.1*(1-u)).toFixed(3)+')';prodShadow.style.opacity=(.5+.35*u).toFixed(3)}
-  }
-  /* the dotted ribbons stay clear of the product on show (its layout box, measured on resize and at each switch);
-     the clear area eases across to the next product */
-  var hHole=null,hTarget=null;
-  function hBox(el){var x=0,y=0,e=el;while(e&&e!==hero0){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return [x,y,el.offsetWidth,el.offsetHeight]}
-  function hMeasure(){if(slides[slideOn])hTarget=hBox(slides[slideOn])}
-  function hRender(){
-    if(hLiq){
-      if(hTarget){if(!hHole)hHole=hTarget.slice();else for(var i=0;i<4;i++)hHole[i]+=(hTarget[i]-hHole[i])*.05;hLiq.hole(hHole)}
-      hLiq.draw(hL);if(hFrame++%6===0)hLight();
-    }
-    fDraw();hFloat();
-  }
-  function hTick(now){
-    var dt=Math.min(.1,(now-(hLast||now))/1000);hLast=now;
-    hL+=dt;hF+=dt;fA=(fA+dt*FAN.speed)%360;
-    slideT+=dt;if(slideT>=SLIDE_HOLD){slideT=0;hSwitch()}
-    hRender();
-    hRaf=requestAnimationFrame(hTick);
-  }
-  /* runs while on screen. For visitors who prefer less motion the ribbons, fan and floating stay on a still frame,
-     but the products and their names still change, as a plain fade (the CSS drops the drift and blur), a little
-     slower; the still frame is drawn again around the new product */
-  var hFadeT=null;
+  /* only while on screen */
   function hSync(){
-    var on=hVisible&&!hPaused&&!document.hidden,run=on&&!RM.matches,fade=on&&RM.matches;
-    if(run&&hRaf===null){hLast=0;hRaf=requestAnimationFrame(hTick)}
-    else if(!run&&hRaf!==null){cancelAnimationFrame(hRaf);hRaf=null}
-    if(fade&&hFadeT===null)hFadeT=setInterval(function(){hSwitch();if(hTarget)hHole=hTarget.slice();hRender()},(SLIDE_HOLD+1)*1000);
-    else if(!fade&&hFadeT!==null){clearInterval(hFadeT);hFadeT=null}
+    var on=hVisible&&!hPaused&&!document.hidden;
+    if(on&&hTimer===null)hTimer=setInterval(hSwitch,SLIDE_HOLD*1000);
+    else if(!on&&hTimer!==null){clearInterval(hTimer);hTimer=null}
   }
   new IntersectionObserver(function(es){hVisible=es[0].isIntersecting;hSync()}).observe(hero0);
   document.addEventListener('visibilitychange',hSync);
-  /* a still frame is drawn again when the setting changes or the window is resized (after the canvas has its new size) */
-  var hStillT=null;
-  function hStill(){clearTimeout(hStillT);hStillT=setTimeout(function(){if(hRaf===null)hRender()},150)}
-  onRM(function(){hSync();hStill()});
   if(hBtn)hBtn.addEventListener('click',function(){
     hPaused=!hPaused;
     var l=hPaused?TX.resume:TX.pause;
@@ -409,11 +323,12 @@ if(hero0&&$('.liquid',hero0)){
     hero0.classList.toggle('is-paused',hPaused);
     hSync();
   });
-  hMeasure();addEventListener('resize',function(){hMeasure();hHole=null;hStill()});
-  hRender();hSync();
+  hMeasure();addEventListener('resize',hMeasure);addEventListener('load',hMeasure);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(hMeasure);
+  hSync();
 }
 
-/* sub-pages: the same dotted ribbons behind the page header (brand pages: the waving flag), with its own pause */
+/* sub-pages: the dotted ribbons behind the page header (brand pages: the waving flag), with its own pause */
 var pHead=$('.page-head'),pCv=pHead?$('.liquid',pHead):null;
 if(pCv){
   var pFlag=pHead.getAttribute('data-flag'),pLiq=pFlag?Flag(pCv,pFlag):Waves(pCv,true),pBtn=$('.hero-pause',pHead);
@@ -425,7 +340,7 @@ if(pCv){
       pT+=dt;pLiq.draw(pT);
       pRaf=requestAnimationFrame(pTick);
     };
-    /* still for visitors who prefer less motion, as on the homepage */
+    /* still for visitors who prefer less motion */
     var pSync=function(){
       var run=pVis&&!pPaused&&!document.hidden&&!RM.matches;
       if(run&&pRaf===null){pLast=0;pRaf=requestAnimationFrame(pTick)}
@@ -550,11 +465,12 @@ $$('[data-live]').forEach(function(el){liveIO.observe(el)});
 document.addEventListener('visibilitychange',function(){document.body.classList.toggle('paused',document.hidden)});
 
 /* nav */
-/* the nav stays invisible over the dark top of the page and turns into a white sheet once the page is light */
-var nav=$('.nav'),menuBtn=$('.menu-btn'),navSolid=null,navScrolled=null,darkTop=$('.hero, .page-head'),navLim=24;
-function navMeasure(){navLim=darkTop?Math.max(24,darkTop.offsetTop+darkTop.offsetHeight-nav.offsetHeight-1):24}
+/* the nav stays invisible over the dark top of the page and turns into a white sheet once the page is light; the home page
+   and the product pages are light from the top (Dec 2026), so there it is a white sheet at once */
+var nav=$('.nav'),menuBtn=$('.menu-btn'),navSolid=null,navScrolled=null,darkTop=$('.page-head:not(.is-light)'),navLim=24;
+function navMeasure(){if(darkTop)navLim=Math.max(24,darkTop.offsetTop+darkTop.offsetHeight-nav.offsetHeight-1)}
 function navUpdate(){
-  var s=scrollY>navLim||nav.classList.contains('open')||nav.classList.contains('drop-open');
+  var s=!darkTop||scrollY>navLim||nav.classList.contains('open')||nav.classList.contains('drop-open');
   if(s!==navSolid){navSolid=s;nav.classList.toggle('solid',s)}
   /* off the very top but still over the dark part: the bar darkens so the text below never shows through it */
   var sc=scrollY>8;
